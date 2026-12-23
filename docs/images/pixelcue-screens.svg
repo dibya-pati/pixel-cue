@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="title desc">
+  <title id="title">PixelCue — Pixel Now Playing to Amazon Music Screen Mockups</title>
+  <desc id="desc">Three Pixel 11 Pro screens showing PixelCue Captured History, Lock Screen Notification and Quick Settings Tile, and Playback Engine Settings with Now Playing History Import.</desc>
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B10" />
+      <stop offset="50%" stop-color="#0B1017" />
+      <stop offset="100%" stop-color="#0D1520" />
+    </linearGradient>
+
+    <radialGradient id="ambientGlowLeft" cx="20%" cy="35%" r="38%">
+      <stop offset="0%" stop-color="#00A8E1" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#00A8E1" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambientGlowRight" cx="80%" cy="65%" r="38%">
+      <stop offset="0%" stop-color="#25D1DA" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#25D1DA" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#192A3A" />
+      <stop offset="100%" stop-color="#131B26" />
+    </linearGradient>
+
+    <linearGradient id="cyanBtn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A8E1" />
+      <stop offset="100%" stop-color="#25D1DA" />
+    </linearGradient>
+
+    <linearGradient id="cyanTile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25D1DA" />
+      <stop offset="100%" stop-color="#00A8E1" />
+    </linearGradient>
+
+    <linearGradient id="artM83" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3D7F" />
+      <stop offset="50%" stop-color="#6B2CF5" />
+      <stop offset="100%" stop-color="#00A8E1" />
+    </linearGradient>
+
+    <linearGradient id="artBen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5A623" />
+      <stop offset="100%" stop-color="#7B3F00" />
+    </linearGradient>
+
+    <linearGradient id="artWeeknd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+
+    <linearGradient id="artDaft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25D1DA" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+
+    <filter id="phoneShadow" x="-10%" y="-6%" width="120%" height="114%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="680" fill="url(#bgGrad)" />
+  <rect width="1200" height="680" fill="url(#ambientGlowLeft)" />
+  <rect width="1200" height="680" fill="url(#ambientGlowRight)" />
+
+  <!-- Subtle Grid Texture -->
+  <g stroke="#1B2636" stroke-width="0.6" opacity="0.28">
+    <line x1="0" y1="170" x2="1200" y2="170" />
+    <line x1="0" y1="340" x2="1200" y2="340" />
+    <line x1="0" y1="510" x2="1200" y2="510" />
+    <line x1="408" y1="0" x2="408" y2="680" />
+    <line x1="792" y1="0" x2="792" y2="680" />
+  </g>
+
+  <!-- Section Headers -->
+  <g class="font-sans" text-anchor="middle">
+    <text x="216" y="34" fill="#E6EEF4" font-size="14" font-weight="700" letter-spacing="0.2">1. App &amp; Captured History</text>
+    <text x="600" y="34" fill="#E6EEF4" font-size="14" font-weight="700" letter-spacing="0.2">2. Lock Screen &amp; Quick Tile</text>
+    <text x="984" y="34" fill="#E6EEF4" font-size="14" font-weight="700" letter-spacing="0.2">3. Playback Engine &amp; History Import</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- SCREEN 1: APP & CAPTURED HISTORY (x=48..384, y=54..650)              -->
+  <!-- ===================================================================== -->
+  <g id="phone-1" filter="url(#phoneShadow)">
+    <!-- Pixel 11 Pro Frame -->
+    <rect x="48" y="54" width="336" height="596" rx="36" fill="#141C27" stroke="#2D3E52" stroke-width="2" />
+    <rect x="56" y="62" width="320" height="580" rx="29" fill="#0B1017" />
+
+    <!-- Status Bar -->
+    <g class="font-sans">
+      <text x="76" y="81" fill="#E6EEF4" font-size="10.5" font-weight="600">9:41</text>
+      <circle cx="216" cy="77" r="5" fill="#04070B" stroke="#1E2B3A" stroke-width="1" />
+      <circle cx="216" cy="77" r="2" fill="#0F1B29" />
+      <!-- Signal + 5G + Battery -->
+      <rect x="312" y="76" width="2.5" height="5" rx="1" fill="#E6EEF4" />
+      <rect x="316" y="74" width="2.5" height="7" rx="1" fill="#E6EEF4" />
+      <rect x="320" y="72" width="2.5" height="9" rx="1" fill="#E6EEF4" />
+      <text x="326" y="81" fill="#E6EEF4" font-size="8.5" font-weight="700">5G</text>
+      <rect x="342" y="72.5" width="16" height="9" rx="2.5" fill="none" stroke="#9FB2C3" stroke-width="1.2" />
+      <rect x="344" y="74.5" width="10" height="5" rx="1" fill="#25D1DA" />
+      <rect x="358.5" y="75" width="1.5" height="4" rx="0.5" fill="#9FB2C3" />
+    </g>
+
+    <!-- Top App Bar -->
+    <g class="font-sans">
+      <rect x="56" y="90" width="320" height="44" fill="#0F1720" />
+      <line x1="56" y1="134" x2="376" y2="134" stroke="#1B2636" stroke-width="1" />
+      <!-- Brand Icon -->
+      <circle cx="82" cy="112" r="11" fill="#00A8E1" opacity="0.2" />
+      <circle cx="82" cy="112" r="8" fill="#131B26" stroke="#25D1DA" stroke-width="1.5" />
+      <polygon points="79.5,108 86.5,112 79.5,116" fill="#25D1DA" />
+      <text x="100" y="109" fill="#E6EEF4" font-size="14" font-weight="700">PixelCue</text>
+      <text x="100" y="122" fill="#9FB2C3" font-size="9">Now Playing → Amazon Music</text>
+      <!-- Top Bar Action Icons -->
+      <circle cx="328" cy="112" r="8.5" fill="#1B2636" />
+      <text x="328" y="115.5" fill="#9FB2C3" font-size="10" font-weight="700" text-anchor="middle">i</text>
+      <circle cx="354" cy="112" r="8.5" fill="#1B2636" />
+      <circle cx="354" cy="112" r="3.5" fill="none" stroke="#9FB2C3" stroke-width="1.4" />
+    </g>
+
+    <!-- Status Chips -->
+    <g class="font-sans">
+      <!-- Chip 1: Pixel Listener Active -->
+      <rect x="68" y="142" width="106" height="22" rx="11" fill="#131B26" stroke="#243342" stroke-width="1" />
+      <circle cx="79" cy="153" r="3.2" fill="#2ECC71" />
+      <text x="87" y="156" fill="#E6EEF4" font-size="8.1" font-weight="600">Pixel Listener Active</text>
+
+      <!-- Chip 2: Amazon Music Ready -->
+      <rect x="178" y="142" width="105" height="22" rx="11" fill="#131B26" stroke="#243342" stroke-width="1" />
+      <circle cx="189" cy="153" r="3.2" fill="#2ECC71" />
+      <text x="197" y="156" fill="#E6EEF4" font-size="8.1" font-weight="600">Amazon Music Ready</text>
+
+      <!-- Chip 3: Pixel History -->
+      <rect x="287" y="142" width="77" height="22" rx="11" fill="#1B2636" stroke="#2B3D52" stroke-width="1" />
+      <circle cx="298" cy="153" r="4" fill="none" stroke="#25D1DA" stroke-width="1.2" />
+      <polyline points="298,150.5 298,153 300,154" fill="none" stroke="#25D1DA" stroke-width="1.2" stroke-linecap="round" />
+      <text x="306" y="156" fill="#E6EEF4" font-size="8.1" font-weight="600">Pixel History</text>
+    </g>
+
+    <!-- Hero Latest Now Playing Card -->
+    <g class="font-sans">
+      <rect x="70" y="172" width="292" height="140" rx="18" fill="url(#heroGrad)" stroke="#264054" stroke-width="1.2" />
+      <text x="84" y="191" fill="#25D1DA" font-size="8.2" font-weight="700" letter-spacing="0.6">LATEST NOW PLAYING</text>
+      <rect x="234" y="179" width="74" height="15" rx="7.5" fill="#153242" />
+      <text x="271" y="189.5" fill="#B8ECFF" font-size="7.5" font-weight="600" text-anchor="middle">Pixel Now Playing</text>
+      <text x="348" y="190" fill="#9FB2C3" font-size="8" text-anchor="end">Just now</text>
+
+      <!-- Hero Album Art -->
+      <rect x="84" y="201" width="56" height="56" rx="12" fill="url(#artM83)" />
+      <circle cx="112" cy="229" r="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.5" />
+      <circle cx="112" cy="229" r="6" fill="#0B1017" fill-opacity="0.65" />
+
+      <!-- Hero Track Metadata -->
+      <text x="150" y="218" fill="#E6EEF4" font-size="14" font-weight="700">Midnight City</text>
+      <text x="150" y="235" fill="#B6C6D4" font-size="10.5" font-weight="500">M83</text>
+      <text x="150" y="250" fill="#859BB0" font-size="9">Hurry Up, We're Dreaming</text>
+
+      <!-- Hero Action Buttons -->
+      <rect x="84" y="268" width="174" height="32" rx="11" fill="url(#cyanBtn)" />
+      <text x="171" y="288" fill="#00202D" font-size="10.5" font-weight="700" text-anchor="middle">▶  Play on Amazon</text>
+
+      <rect x="266" y="268" width="82" height="32" rx="11" fill="#1B2636" stroke="#2F4358" stroke-width="1" />
+      <circle cx="285" cy="283" r="4" fill="none" stroke="#E6EEF4" stroke-width="1.3" />
+      <line x1="288" y1="286" x2="291" y2="289" stroke="#E6EEF4" stroke-width="1.3" stroke-linecap="round" />
+      <text x="316" y="288" fill="#E6EEF4" font-size="10" font-weight="600" text-anchor="middle">Search</text>
+    </g>
+
+    <!-- Quick Play / Test Bar -->
+    <g class="font-sans">
+      <rect x="70" y="320" width="292" height="54" rx="14" fill="#131B26" stroke="#243342" stroke-width="1" />
+      <text x="82" y="336" fill="#E6EEF4" font-size="9" font-weight="600">Quick Play / Test Bridge</text>
+      <rect x="82" y="342" width="214" height="24" rx="8" fill="#0B1017" stroke="#2B3D52" stroke-width="1" />
+      <text x="90" y="357.5" fill="#7D93A8" font-size="8.2">Test track (e.g. Midnight City by M83)</text>
+      <rect x="302" y="342" width="48" height="24" rx="8" fill="#1B2636" stroke="#2F4358" stroke-width="1" />
+      <text x="326" y="357.5" fill="#25D1DA" font-size="9" font-weight="700" text-anchor="middle">Play</text>
+    </g>
+
+    <!-- Captured Tracks Header -->
+    <g class="font-sans">
+      <text x="72" y="394" fill="#E6EEF4" font-size="11.5" font-weight="700">Captured Tracks</text>
+      <rect x="242" y="380" width="46" height="20" rx="10" fill="#153242" stroke="#00A8E1" stroke-width="1" />
+      <text x="265" y="393" fill="#B8ECFF" font-size="8.2" font-weight="600" text-anchor="middle">All (4)</text>
+      <rect x="294" y="380" width="68" height="20" rx="10" fill="#131B26" stroke="#263442" stroke-width="1" />
+      <text x="328" y="393" fill="#9FB2C3" font-size="8.2" font-weight="500" text-anchor="middle">Favorites (2)</text>
+    </g>
+
+    <!-- Track List Rows -->
+    <g class="font-sans">
+      <!-- Row 1: Stand by Me -->
+      <rect x="70" y="408" width="292" height="58" rx="14" fill="#131B26" stroke="#223040" stroke-width="1" />
+      <rect x="80" y="417" width="40" height="40" rx="9" fill="url(#artBen)" />
+      <circle cx="100" cy="437" r="9" fill="#0B1017" fill-opacity="0.35" />
+      <text x="128" y="432" fill="#E6EEF4" font-size="11" font-weight="600">Stand by Me</text>
+      <text x="128" y="445" fill="#9FB2C3" font-size="9">Ben E. King</text>
+      <text x="128" y="457" fill="#708495" font-size="7.8">12m ago · Played 2× · ASIN cached</text>
+      <!-- Favorite Heart (filled) -->
+      <path d="M302,434 C302,431.5 299.5,430 297.5,431.5 C295.5,430 293,431.5 293,434 C293,437.5 297.5,440.5 297.5,440.5 C297.5,440.5 302,437.5 302,434 Z" fill="#FF5C8D" />
+      <!-- Play button -->
+      <circle cx="334" cy="437" r="13" fill="#1B2636" stroke="#2C3E52" stroke-width="1" />
+      <polygon points="331,432 340,437 331,442" fill="#25D1DA" />
+
+      <!-- Row 2: Starboy -->
+      <rect x="70" y="474" width="292" height="58" rx="14" fill="#131B26" stroke="#223040" stroke-width="1" />
+      <rect x="80" y="483" width="40" height="40" rx="9" fill="url(#artWeeknd)" />
+      <line x1="88" y1="491" x2="112" y2="515" stroke="#FDA4AF" stroke-width="2" stroke-opacity="0.6" />
+      <line x1="112" y1="491" x2="88" y2="515" stroke="#FDA4AF" stroke-width="2" stroke-opacity="0.6" />
+      <text x="128" y="498" fill="#E6EEF4" font-size="11" font-weight="600">Starboy</text>
+      <text x="128" y="511" fill="#9FB2C3" font-size="9">The Weeknd</text>
+      <text x="128" y="523" fill="#708495" font-size="7.8">48m ago · Played 1×</text>
+      <!-- Favorite Heart (outline) -->
+      <path d="M302,500 C302,497.5 299.5,496 297.5,497.5 C295.5,496 293,497.5 293,500 C293,503.5 297.5,506.5 297.5,506.5 C297.5,506.5 302,503.5 302,500 Z" fill="none" stroke="#7F96AA" stroke-width="1.4" />
+      <circle cx="334" cy="503" r="13" fill="#1B2636" stroke="#2C3E52" stroke-width="1" />
+      <polygon points="331,498 340,503 331,508" fill="#25D1DA" />
+
+      <!-- Row 3: Instant Crush -->
+      <rect x="70" y="540" width="292" height="58" rx="14" fill="#131B26" stroke="#223040" stroke-width="1" />
+      <rect x="80" y="549" width="40" height="40" rx="9" fill="url(#artDaft)" />
+      <rect x="91" y="560" width="18" height="18" rx="9" fill="none" stroke="#E6EEF4" stroke-opacity="0.55" stroke-width="1.6" />
+      <text x="128" y="564" fill="#E6EEF4" font-size="11" font-weight="600">Instant Crush</text>
+      <text x="128" y="577" fill="#9FB2C3" font-size="9">Daft Punk</text>
+      <text x="128" y="589" fill="#708495" font-size="7.8">2h ago · Random Access Memories</text>
+      <!-- Favorite Heart (filled) -->
+      <path d="M302,566 C302,563.5 299.5,562 297.5,563.5 C295.5,562 293,563.5 293,566 C293,569.5 297.5,572.5 297.5,572.5 C297.5,572.5 302,569.5 302,566 Z" fill="#FF5C8D" />
+      <circle cx="334" cy="569" r="13" fill="#1B2636" stroke="#2C3E52" stroke-width="1" />
+      <polygon points="331,564 340,569 331,574" fill="#25D1DA" />
+    </g>
+
+    <!-- Bottom Nav Gesture Pill -->
+    <rect x="172" y="628" width="88" height="3.5" rx="2" fill="#4A5D70" />
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- SCREEN 2: LOCK SCREEN & QUICK TILE (x=432..768, y=54..650)           -->
+  <!-- ===================================================================== -->
+  <g id="phone-2" filter="url(#phoneShadow)">
+    <!-- Pixel 11 Pro Frame -->
+    <rect x="432" y="54" width="336" height="596" rx="36" fill="#141C27" stroke="#2D3E52" stroke-width="2" />
+    <rect x="440" y="62" width="320" height="580" rx="29" fill="#0B1017" />
+
+    <!-- Status Bar -->
+    <g class="font-sans">
+      <text x="460" y="81" fill="#E6EEF4" font-size="10.5" font-weight="600">9:41</text>
+      <circle cx="600" cy="77" r="5" fill="#04070B" stroke="#1E2B3A" stroke-width="1" />
+      <circle cx="600" cy="77" r="2" fill="#0F1B29" />
+      <rect x="696" y="76" width="2.5" height="5" rx="1" fill="#E6EEF4" />
+      <rect x="700" y="74" width="2.5" height="7" rx="1" fill="#E6EEF4" />
+      <rect x="704" y="72" width="2.5" height="9" rx="1" fill="#E6EEF4" />
+      <text x="710" y="81" fill="#E6EEF4" font-size="8.5" font-weight="700">5G</text>
+      <rect x="726" y="72.5" width="16" height="9" rx="2.5" fill="none" stroke="#9FB2C3" stroke-width="1.2" />
+      <rect x="728" y="74.5" width="10" height="5" rx="1" fill="#25D1DA" />
+      <rect x="742.5" y="75" width="1.5" height="4" rx="0.5" fill="#9FB2C3" />
+    </g>
+
+    <!-- Shade Top Header -->
+    <g class="font-sans">
+      <text x="456" y="104" fill="#9FB2C3" font-size="9.5" font-weight="600">Pixel Quick Settings &amp; Notification Shade</text>
+    </g>
+
+    <!-- Quick Settings Tiles Grid -->
+    <g class="font-sans">
+      <!-- Active PixelCue Play Tile -->
+      <rect x="454" y="114" width="142" height="58" rx="22" fill="url(#cyanTile)" />
+      <!-- Tile Icon -->
+      <circle cx="474" cy="143" r="11" fill="#00262E" fill-opacity="0.18" />
+      <path d="M471,147 L471,139 L478,137.5 L478,145.5" fill="none" stroke="#00202D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="469.5" cy="147" r="1.8" fill="#00202D" />
+      <circle cx="476.5" cy="145.5" r="1.8" fill="#00202D" />
+      <text x="492" y="139" fill="#00202D" font-size="10.5" font-weight="700">PixelCue Play</text>
+      <text x="492" y="152" fill="#003547" font-size="8.4" font-weight="600">Midnight City • M83</text>
+
+      <!-- Inactive Tile: Internet -->
+      <rect x="604" y="114" width="142" height="58" rx="22" fill="#1B2636" stroke="#28384D" stroke-width="1" />
+      <path d="M620,141 C624,137.5 629,137.5 633,141 M622.5,144 C625,142 628,142 630.5,144" fill="none" stroke="#E6EEF4" stroke-width="1.5" stroke-linecap="round" />
+      <circle cx="626.5" cy="147" r="1.3" fill="#E6EEF4" />
+      <text x="642" y="139" fill="#E6EEF4" font-size="10" font-weight="600">Internet</text>
+      <text x="642" y="152" fill="#9FB2C3" font-size="8.2">Pixel 5G</text>
+
+      <!-- Inactive Tile: Bluetooth -->
+      <rect x="454" y="180" width="142" height="54" rx="22" fill="#1B2636" stroke="#28384D" stroke-width="1" />
+      <polyline points="471,201 477,206 474,209 474,199 477,202 471,207" fill="none" stroke="#E6EEF4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="492" y="203" fill="#E6EEF4" font-size="10" font-weight="600">Bluetooth</text>
+      <text x="492" y="216" fill="#9FB2C3" font-size="8.2">Pixel Buds Pro 2</text>
+
+      <!-- Inactive Tile: Do Not Disturb -->
+      <rect x="604" y="180" width="142" height="54" rx="22" fill="#131B26" stroke="#243342" stroke-width="1" />
+      <circle cx="626.5" cy="207" r="6" fill="none" stroke="#9FB2C3" stroke-width="1.4" />
+      <line x1="623.5" y1="207" x2="629.5" y2="207" stroke="#9FB2C3" stroke-width="1.4" stroke-linecap="round" />
+      <text x="642" y="203" fill="#9FB2C3" font-size="10" font-weight="600">Do Not Disturb</text>
+      <text x="642" y="216" fill="#708495" font-size="8.2">Off</text>
+
+      <!-- Brightness Slider -->
+      <rect x="454" y="246" width="292" height="18" rx="9" fill="#131B26" />
+      <rect x="454" y="246" width="206" height="18" rx="9" fill="url(#cyanBtn)" />
+      <circle cx="465" cy="255" r="4" fill="#00202D" />
+    </g>
+
+    <!-- Notifications Section -->
+    <g class="font-sans">
+      <text x="456" y="284" fill="#9FB2C3" font-size="9.5" font-weight="600">Notifications</text>
+
+      <!-- Pixel Ambient Now Playing Banner -->
+      <rect x="454" y="294" width="292" height="68" rx="18" fill="#131B26" stroke="#263442" stroke-width="1" />
+      <circle cx="477" cy="328" r="14" fill="#1B2636" stroke="#2E4157" stroke-width="1" />
+      <path d="M474,332 L474,323 L481,321.5 L481,330.5" fill="none" stroke="#7FD4FF" stroke-width="1.6" stroke-linecap="round" />
+      <circle cx="472.5" cy="332" r="1.8" fill="#7FD4FF" />
+      <circle cx="479.5" cy="330.5" r="1.8" fill="#7FD4FF" />
+
+      <text x="500" y="313" fill="#9FB2C3" font-size="8.5" font-weight="600">Pixel Now Playing · now</text>
+      <text x="500" y="330" fill="#E6EEF4" font-size="11.5" font-weight="700">Midnight City by M83</text>
+      <text x="500" y="345" fill="#7D93A8" font-size="8.2">Detected nearby via Android System Intelligence</text>
+
+      <!-- Bridge Indicator -->
+      <line x1="600" y1="364" x2="600" y2="380" stroke="#25D1DA" stroke-width="1.4" stroke-dasharray="2.5,2.5" />
+      <rect x="524" y="366" width="152" height="16" rx="8" fill="#153242" stroke="#00A8E1" stroke-width="0.9" />
+      <text x="600" y="377" fill="#B8ECFF" font-size="7.6" font-weight="700" text-anchor="middle">PixelCue Listener → Silent Action</text>
+
+      <!-- PixelCue Companion Actionable Notification -->
+      <rect x="454" y="388" width="292" height="128" rx="20" fill="#16222E" stroke="#00A8E1" stroke-width="1.3" />
+      <!-- Notification App Header -->
+      <circle cx="472" cy="406" r="6.5" fill="#00A8E1" />
+      <polygon points="470.2,403.3 475,406 470.2,408.7" fill="#00202D" />
+      <text x="484" y="409.5" fill="#25D1DA" font-size="8.8" font-weight="700">PixelCue • Silent · Just now</text>
+
+      <!-- Notification Title & Subtitle -->
+      <text x="468" y="432" fill="#E6EEF4" font-size="13" font-weight="700">Midnight City</text>
+      <text x="468" y="447" fill="#B6C6D4" font-size="9.2">M83 • Tap to play on Amazon Music</text>
+      <!-- Mini Album Art -->
+      <rect x="688" y="412" width="44" height="44" rx="10" fill="url(#artM83)" />
+      <circle cx="710" cy="434" r="11" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.3" />
+
+      <!-- Notification Action Buttons -->
+      <rect x="468" y="470" width="128" height="32" rx="16" fill="url(#cyanBtn)" />
+      <text x="532" y="489.5" fill="#00202D" font-size="10" font-weight="700" text-anchor="middle">▶  Play Now</text>
+
+      <rect x="604" y="470" width="128" height="32" rx="16" fill="#1B2636" stroke="#2F4358" stroke-width="1" />
+      <circle cx="645" cy="485.5" r="4" fill="none" stroke="#E6EEF4" stroke-width="1.3" />
+      <line x1="648" y1="488.5" x2="651" y2="491.5" stroke="#E6EEF4" stroke-width="1.3" stroke-linecap="round" />
+      <text x="676" y="489.5" fill="#E6EEF4" font-size="10" font-weight="600" text-anchor="middle">Search</text>
+
+      <!-- Trampoline Compliance Callout -->
+      <rect x="454" y="528" width="292" height="74" rx="16" fill="#131B26" stroke="#223040" stroke-width="1" />
+      <circle cx="470" cy="547" r="4" fill="#2ECC71" />
+      <text x="480" y="550" fill="#2ECC71" font-size="8.4" font-weight="700">Direct Activity PendingIntent (Android 12–16+)</text>
+      <text x="468" y="568" fill="#E6EEF4" font-size="9.5" font-weight="600">Zero-UI AmazonPlayTrampolineActivity</text>
+      <text x="468" y="583" fill="#9FB2C3" font-size="8.2">Launches Amazon Music directly from Lock Screen,</text>
+      <text x="468" y="594" fill="#9FB2C3" font-size="8.2">Notification actions, or Quick Settings without UI flash.</text>
+    </g>
+
+    <!-- Bottom Nav Gesture Pill -->
+    <rect x="556" y="628" width="88" height="3.5" rx="2" fill="#4A5D70" />
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- SCREEN 3: PLAYBACK ENGINE & HISTORY IMPORT (x=816..1152, y=54..650)  -->
+  <!-- ===================================================================== -->
+  <g id="phone-3" filter="url(#phoneShadow)">
+    <!-- Pixel 11 Pro Frame -->
+    <rect x="816" y="54" width="336" height="596" rx="36" fill="#141C27" stroke="#2D3E52" stroke-width="2" />
+    <rect x="824" y="62" width="320" height="580" rx="29" fill="#0B1017" />
+
+    <!-- Status Bar -->
+    <g class="font-sans">
+      <text x="844" y="81" fill="#E6EEF4" font-size="10.5" font-weight="600">9:41</text>
+      <circle cx="984" cy="77" r="5" fill="#04070B" stroke="#1E2B3A" stroke-width="1" />
+      <circle cx="984" cy="77" r="2" fill="#0F1B29" />
+      <rect x="1080" y="76" width="2.5" height="5" rx="1" fill="#E6EEF4" />
+      <rect x="1084" y="74" width="2.5" height="7" rx="1" fill="#E6EEF4" />
+      <rect x="1088" y="72" width="2.5" height="9" rx="1" fill="#E6EEF4" />
+      <text x="1094" y="81" fill="#E6EEF4" font-size="8.5" font-weight="700">5G</text>
+      <rect x="1110" y="72.5" width="16" height="9" rx="2.5" fill="none" stroke="#9FB2C3" stroke-width="1.2" />
+      <rect x="1112" y="74.5" width="10" height="5" rx="1" fill="#25D1DA" />
+      <rect x="1126.5" y="75" width="1.5" height="4" rx="0.5" fill="#9FB2C3" />
+    </g>
+
+    <!-- TOP HALF: Pixel Native Now Playing History Share / Import Flow -->
+    <g class="font-sans">
+      <rect x="838" y="94" width="292" height="172" rx="18" fill="#131B26" stroke="#263442" stroke-width="1.1" />
+      <text x="852" y="114" fill="#E6EEF4" font-size="10.5" font-weight="700">Pixel Now Playing History</text>
+      <rect x="1058" y="101" width="60" height="18" rx="9" fill="#1B2636" />
+      <text x="1088" y="113" fill="#7FD4FF" font-size="8" font-weight="600" text-anchor="middle">2 Selected</text>
+
+      <!-- Selected History Item 1 -->
+      <rect x="850" y="124" width="268" height="36" rx="10" fill="#1B2636" stroke="#2C3E52" stroke-width="0.9" />
+      <rect x="860" y="135" width="14" height="14" rx="4" fill="#00A8E1" />
+      <polyline points="863,142 866,145 871,138" fill="none" stroke="#00202D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="882" y="140" fill="#E6EEF4" font-size="9.5" font-weight="600">Midnight City</text>
+      <text x="882" y="152" fill="#9FB2C3" font-size="8">M83 · 9:38 PM</text>
+
+      <!-- Selected History Item 2 -->
+      <rect x="850" y="166" width="268" height="36" rx="10" fill="#1B2636" stroke="#2C3E52" stroke-width="0.9" />
+      <rect x="860" y="177" width="14" height="14" rx="4" fill="#00A8E1" />
+      <polyline points="863,184 866,187 871,180" fill="none" stroke="#00202D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="882" y="182" fill="#E6EEF4" font-size="9.5" font-weight="600">Instant Crush</text>
+      <text x="882" y="194" fill="#9FB2C3" font-size="8">Daft Punk · 8:50 PM</text>
+
+      <!-- Share Target Badge -->
+      <rect x="850" y="210" width="268" height="44" rx="12" fill="#153242" stroke="#00A8E1" stroke-width="1.2" />
+      <text x="984" y="228" fill="#25D1DA" font-size="8.7" font-weight="700" text-anchor="middle">Multi-select or Single Share → Play on Amazon Music</text>
+      <text x="984" y="243" fill="#B8ECFF" font-size="7.5" text-anchor="middle">Single track plays now · Multi-track imports to PixelCue</text>
+    </g>
+
+    <!-- BOTTOM HALF: PixelCue Material 3 Settings Sheet -->
+    <g class="font-sans">
+      <rect x="838" y="276" width="292" height="340" rx="22" fill="#131B26" stroke="#2A3C50" stroke-width="1.2" />
+      <!-- Bottom Sheet Drag Handle -->
+      <rect x="966" y="284" width="36" height="3.5" rx="2" fill="#3A4B5C" />
+
+      <text x="854" y="306" fill="#E6EEF4" font-size="12" font-weight="700">PixelCue Settings</text>
+      <text x="854" y="322" fill="#25D1DA" font-size="8.5" font-weight="700">Amazon Music Playback Mode</text>
+
+      <!-- Selected Radio Card: Instant Auto-Play -->
+      <rect x="852" y="330" width="264" height="54" rx="13" fill="#153242" stroke="#00A8E1" stroke-width="1.4" />
+      <circle cx="870" cy="357" r="7" fill="none" stroke="#25D1DA" stroke-width="1.8" />
+      <circle cx="870" cy="357" r="3.6" fill="#25D1DA" />
+      <text x="886" y="350" fill="#E6EEF4" font-size="10.2" font-weight="700">Instant Auto-Play</text>
+      <text x="886" y="364" fill="#B8ECFF" font-size="8">MediaSession voice engine + ASIN ?do=playfull</text>
+      <text x="886" y="375" fill="#7FD4FF" font-size="7.4">Direct playback in Amazon Music with web fallback</text>
+
+      <!-- Unselected Radio Card: Amazon Music Search -->
+      <rect x="852" y="390" width="264" height="44" rx="13" fill="#0F1720" stroke="#263442" stroke-width="1" />
+      <circle cx="870" cy="412" r="7" fill="none" stroke="#708495" stroke-width="1.6" />
+      <text x="886" y="408" fill="#E6EEF4" font-size="10" font-weight="600">Amazon Music Search</text>
+      <text x="886" y="422" fill="#9FB2C3" font-size="8">Open track search results inside Amazon Music</text>
+
+      <!-- Divider -->
+      <line x1="852" y1="444" x2="1116" y2="444" stroke="#243342" stroke-width="1" />
+
+      <!-- Switch 1: Instant Play Notification -->
+      <text x="854" y="463" fill="#E6EEF4" font-size="9.8" font-weight="600">Instant Play Notification</text>
+      <text x="854" y="476" fill="#9FB2C3" font-size="7.8">Post silent Play / Search alert on track detection</text>
+      <rect x="1078" y="454" width="36" height="20" rx="10" fill="#25D1DA" />
+      <circle cx="1104" cy="464" r="7" fill="#00262E" />
+
+      <!-- Switch 2: Auto-fetch Album Artwork -->
+      <text x="854" y="499" fill="#E6EEF4" font-size="9.8" font-weight="600">Auto-fetch Album Artwork</text>
+      <text x="854" y="512" fill="#9FB2C3" font-size="7.8">Look up cover art, album &amp; Amazon ASIN cache</text>
+      <rect x="1078" y="490" width="36" height="20" rx="10" fill="#25D1DA" />
+      <circle cx="1104" cy="500" r="7" fill="#00262E" />
+
+      <!-- Divider -->
+      <line x1="852" y1="524" x2="1116" y2="524" stroke="#243342" stroke-width="1" />
+
+      <!-- Deduplication Cooldown -->
+      <text x="854" y="542" fill="#E6EEF4" font-size="9.5" font-weight="600">Deduplication Cooldown</text>
+      <text x="854" y="554" fill="#9FB2C3" font-size="7.6">Ignore repeated detections of the same track</text>
+
+      <!-- Cooldown Chips -->
+      <g>
+        <rect x="854" y="564" width="54" height="24" rx="9" fill="#0F1720" stroke="#263442" stroke-width="1" />
+        <text x="881" y="579.5" fill="#9FB2C3" font-size="8.6" font-weight="600" text-anchor="middle">1m</text>
+
+        <rect x="916" y="564" width="60" height="24" rx="9" fill="#153242" stroke="#25D1DA" stroke-width="1.3" />
+        <text x="946" y="579.5" fill="#25D1DA" font-size="8.8" font-weight="700" text-anchor="middle">5m</text>
+
+        <rect x="984" y="564" width="58" height="24" rx="9" fill="#0F1720" stroke="#263442" stroke-width="1" />
+        <text x="1013" y="579.5" fill="#9FB2C3" font-size="8.6" font-weight="600" text-anchor="middle">15m</text>
+
+        <rect x="1050" y="564" width="60" height="24" rx="9" fill="#0F1720" stroke="#263442" stroke-width="1" />
+        <text x="1080" y="579.5" fill="#9FB2C3" font-size="8.6" font-weight="600" text-anchor="middle">30m</text>
+      </g>
+    </g>
+
+    <!-- Bottom Nav Gesture Pill -->
+    <rect x="940" y="628" width="88" height="3.5" rx="2" fill="#4A5D70" />
+  </g>
+</svg>

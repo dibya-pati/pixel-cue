@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelCue</string>
+    <string name="trampoline_label">Play on Amazon Music</string>
+    <string name="listener_service_name">PixelCue Now Playing Listener</string>
+    <string name="tile_label">PixelCue Play</string>
+</resources>

@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" width="1100" height="340" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">PixelCue End-to-End Architecture</title>
+  <desc id="wf-desc">Four-stage pipeline from Pixel Now Playing ambient detection and history share/search to PixelCue Core, One-Tap Surfaces, and the 3-Tier Amazon Music Playback Engine.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+
+    <linearGradient id="wfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C12" />
+      <stop offset="50%" stop-color="#0B1017" />
+      <stop offset="100%" stop-color="#0E1722" />
+    </linearGradient>
+
+    <linearGradient id="accentStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A8E1" />
+      <stop offset="100%" stop-color="#25D1DA" />
+    </linearGradient>
+
+    <linearGradient id="tier1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132B3A" />
+      <stop offset="100%" stop-color="#131B26" />
+    </linearGradient>
+
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#25D1DA" />
+    </marker>
+
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#00A8E1" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="340" rx="14" fill="url(#wfBg)" />
+  <g stroke="#182332" stroke-width="0.6" opacity="0.35">
+    <line x1="0" y1="85" x2="1100" y2="85" />
+    <line x1="0" y1="170" x2="1100" y2="170" />
+    <line x1="0" y1="255" x2="1100" y2="255" />
+    <line x1="275" y1="0" x2="275" y2="340" />
+    <line x1="550" y1="0" x2="550" y2="340" />
+    <line x1="825" y1="0" x2="825" y2="340" />
+  </g>
+
+  <!-- Top Pipeline Title -->
+  <g class="sans">
+    <text x="24" y="30" fill="#E6EEF4" font-size="14" font-weight="700">PixelCue End-to-End Architecture Pipeline</text>
+    <text x="1076" y="30" fill="#7B93A8" font-size="11" text-anchor="end">100% Local Processing • Zero Analytics • 3-Tier Amazon Music Playback</text>
+    <line x1="24" y1="42" x2="1076" y2="42" stroke="#1E2B3B" stroke-width="1" />
+  </g>
+
+  <!-- =================================================================== -->
+  <!-- STAGE 1: AMBIENT DETECTION & EXISTING HISTORY (x=24..256)           -->
+  <!-- =================================================================== -->
+  <g id="stage-1">
+    <rect x="24" y="54" width="232" height="266" rx="12" fill="#0F1620" stroke="#1E2C3D" stroke-width="1.2" />
+    <rect x="34" y="64" width="58" height="18" rx="9" fill="#00A8E1" fill-opacity="0.18" stroke="#00A8E1" stroke-opacity="0.5" stroke-width="0.8" />
+    <text x="63" y="76" class="sans" fill="#25D1DA" font-size="9.5" font-weight="700" text-anchor="middle">STAGE 1</text>
+    <text x="100" y="76.5" class="sans" fill="#E6EEF4" font-size="11.5" font-weight="700">Detection &amp; History</text>
+
+    <!-- Card 1A -->
+    <rect x="34" y="92" width="212" height="106" rx="9" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <circle cx="48" cy="109" r="4" fill="#25D1DA" />
+    <text x="58" y="113" class="sans" fill="#E6EEF4" font-size="11.5" font-weight="700">Pixel Now Playing</text>
+    <text x="44" y="131" class="sans" fill="#9FB2C3" font-size="10">Android System Intelligence</text>
+    <rect x="44" y="140" width="192" height="18" rx="4" fill="#0B1017" />
+    <text x="50" y="152.5" class="mono" fill="#25D1DA" font-size="8.8">com.google.android.as</text>
+    <rect x="44" y="162" width="192" height="26" rx="4" fill="#0B1017" />
+    <text x="50" y="173.5" class="mono" fill="#8FA5B8" font-size="8.2">...pixel.nowplaying / .sense</text>
+    <text x="50" y="184" class="mono" fill="#8FA5B8" font-size="8.2">...ambientmusicmod</text>
+
+    <!-- Card 1B -->
+    <rect x="34" y="208" width="212" height="100" rx="9" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <circle cx="48" cy="225" r="4" fill="#00A8E1" />
+    <text x="58" y="229" class="sans" fill="#E6EEF4" font-size="11.5" font-weight="700">Share &amp; Search Intents</text>
+    <text x="44" y="247" class="sans" fill="#9FB2C3" font-size="10">Pixel Now Playing History</text>
+    <rect x="44" y="256" width="192" height="18" rx="4" fill="#0B1017" />
+    <text x="50" y="268.5" class="mono" fill="#25D1DA" font-size="8.5">ACTION_SEND (1 or N songs)</text>
+    <rect x="44" y="278" width="192" height="18" rx="4" fill="#0B1017" />
+    <text x="50" y="290.5" class="mono" fill="#8FA5B8" font-size="8.5">WEB_SEARCH / MEDIA_SEARCH</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="258" y1="187" x2="284" y2="187" stroke="url(#accentStroke)" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+  <!-- =================================================================== -->
+  <!-- STAGE 2: PIXELCUE CORE (x=288..532)                                 -->
+  <!-- =================================================================== -->
+  <g id="stage-2">
+    <rect x="288" y="54" width="244" height="266" rx="12" fill="#0F1620" stroke="#1E2C3D" stroke-width="1.2" />
+    <rect x="298" y="64" width="58" height="18" rx="9" fill="#00A8E1" fill-opacity="0.18" stroke="#00A8E1" stroke-opacity="0.5" stroke-width="0.8" />
+    <text x="327" y="76" class="sans" fill="#25D1DA" font-size="9.5" font-weight="700" text-anchor="middle">STAGE 2</text>
+    <text x="364" y="76.5" class="sans" fill="#E6EEF4" font-size="11.5" font-weight="700">PixelCue Core</text>
+
+    <!-- Card 2A -->
+    <rect x="298" y="92" width="224" height="64" rx="9" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <text x="310" y="111" class="sans" fill="#25D1DA" font-size="11" font-weight="700">NowPlayingListenerService</text>
+    <text x="310" y="128" class="sans" fill="#C4D3E0" font-size="9.8">Channel filter (drops Live Caption,</text>
+    <text x="310" y="142" class="sans" fill="#9FB2C3" font-size="9.8">Smartspace) + 1m–30m cooldown</text>
+
+    <!-- Card 2B -->
+    <rect x="298" y="164" width="224" height="68" rx="9" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <text x="310" y="183" class="sans" fill="#25D1DA" font-size="11" font-weight="700">NowPlayingParser</text>
+    <text x="310" y="200" class="sans" fill="#C4D3E0" font-size="9.8">Splits "Song by Artist", bullets,</text>
+    <text x="310" y="214" class="sans" fill="#9FB2C3" font-size="9.8">smart quotes, URLs &amp; batch lists</text>
+
+    <!-- Card 2C -->
+    <rect x="298" y="240" width="224" height="68" rx="9" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <text x="310" y="259" class="sans" fill="#25D1DA" font-size="11" font-weight="700">SQLite &amp; ASIN Cache</text>
+    <text x="310" y="276" class="sans" fill="#C4D3E0" font-size="9.8">Local TrackRepository + pre-cached</text>
+    <text x="310" y="290" class="sans" fill="#9FB2C3" font-size="9.8">Deezer / iTunes art &amp; song.link ASIN</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="534" y1="187" x2="560" y2="187" stroke="url(#accentStroke)" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+  <!-- =================================================================== -->
+  <!-- STAGE 3: ONE-TAP SURFACES (x=564..800)                              -->
+  <!-- =================================================================== -->
+  <g id="stage-3">
+    <rect x="564" y="54" width="236" height="266" rx="12" fill="#0F1620" stroke="#1E2C3D" stroke-width="1.2" />
+    <rect x="574" y="64" width="58" height="18" rx="9" fill="#00A8E1" fill-opacity="0.18" stroke="#00A8E1" stroke-opacity="0.5" stroke-width="0.8" />
+    <text x="603" y="76" class="sans" fill="#25D1DA" font-size="9.5" font-weight="700" text-anchor="middle">STAGE 3</text>
+    <text x="640" y="76.5" class="sans" fill="#E6EEF4" font-size="11.5" font-weight="700">One-Tap Surfaces</text>
+
+    <!-- Card 3A -->
+    <rect x="574" y="92" width="216" height="47" rx="8" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <rect x="582" y="102" width="4" height="27" rx="2" fill="#25D1DA" />
+    <text x="594" y="112" class="sans" fill="#E6EEF4" font-size="10.8" font-weight="700">Silent "▶ Play Now" Alert</text>
+    <text x="594" y="128" class="sans" fill="#9FB2C3" font-size="9.4">Lock-screen notification + artwork</text>
+
+    <!-- Card 3B -->
+    <rect x="574" y="147" width="216" height="47" rx="8" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <rect x="582" y="157" width="4" height="27" rx="2" fill="#00A8E1" />
+    <text x="594" y="167" class="sans" fill="#E6EEF4" font-size="10.8" font-weight="700">PixelCue Play Quick Tile</text>
+    <text x="594" y="183" class="sans" fill="#9FB2C3" font-size="9.4">Shows latest track in Quick Settings</text>
+
+    <!-- Card 3C -->
+    <rect x="574" y="202" width="216" height="47" rx="8" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <rect x="582" y="212" width="4" height="27" rx="2" fill="#25D1DA" />
+    <text x="594" y="222" class="sans" fill="#E6EEF4" font-size="10.8" font-weight="700">Material You App</text>
+    <text x="594" y="238" class="sans" fill="#9FB2C3" font-size="9.4">History, Favorites, Quick Play &amp; Export</text>
+
+    <!-- Card 3D -->
+    <rect x="574" y="257" width="216" height="51" rx="8" fill="#131B26" stroke="#00A8E1" stroke-opacity="0.55" stroke-width="1" />
+    <rect x="582" y="267" width="4" height="31" rx="2" fill="#00A8E1" />
+    <text x="594" y="278" class="sans" fill="#25D1DA" font-size="10.8" font-weight="700">Zero-UI Trampoline</text>
+    <text x="594" y="294" class="sans" fill="#9FB2C3" font-size="9.4">AmazonPlayTrampolineActivity</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="802" y1="187" x2="828" y2="187" stroke="url(#accentStroke)" stroke-width="2" marker-end="url(#arrowCyan)" />
+
+  <!-- =================================================================== -->
+  <!-- STAGE 4: 3-TIER PLAYBACK ENGINE (x=832..1076)                       -->
+  <!-- =================================================================== -->
+  <g id="stage-4">
+    <rect x="832" y="54" width="244" height="266" rx="12" fill="#0F1620" stroke="#00A8E1" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="842" y="64" width="58" height="18" rx="9" fill="#00A8E1" fill-opacity="0.22" stroke="#25D1DA" stroke-opacity="0.7" stroke-width="0.8" />
+    <text x="871" y="76" class="sans" fill="#25D1DA" font-size="9.5" font-weight="700" text-anchor="middle">STAGE 4</text>
+    <text x="908" y="76.5" class="sans" fill="#E6EEF4" font-size="11.5" font-weight="700">com.amazon.mp3 Engine</text>
+
+    <!-- Tier 1 -->
+    <rect x="842" y="92" width="224" height="63" rx="9" fill="url(#tier1Bg)" stroke="#25D1DA" stroke-width="1.2" />
+    <text x="854" y="110" class="sans" fill="#25D1DA" font-size="10.8" font-weight="700">Tier 1: MediaSession Auto-Play</text>
+    <text x="854" y="126" class="mono" fill="#E6EEF4" font-size="8.6">playFromSearch(query, extras)</text>
+    <text x="854" y="142" class="sans" fill="#9FB2C3" font-size="9.3">250ms cold-start session polling (6s)</text>
+
+    <!-- Down Arrow 1->2 -->
+    <line x1="954" y1="156" x2="954" y2="168" stroke="#00A8E1" stroke-width="1.6" marker-end="url(#arrowMuted)" />
+
+    <!-- Tier 2 -->
+    <rect x="842" y="170" width="224" height="61" rx="9" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <text x="854" y="188" class="sans" fill="#E6EEF4" font-size="10.8" font-weight="700">Tier 2: ASIN Deep Link</text>
+    <text x="854" y="204" class="mono" fill="#25D1DA" font-size="8.6">/tracks/&lt;ASIN&gt;?do=playfull</text>
+    <text x="854" y="220" class="sans" fill="#9FB2C3" font-size="9.3">Direct single-track playback fallback</text>
+
+    <!-- Down Arrow 2->3 -->
+    <line x1="954" y1="232" x2="954" y2="244" stroke="#00A8E1" stroke-width="1.6" marker-end="url(#arrowMuted)" />
+
+    <!-- Tier 3 -->
+    <rect x="842" y="246" width="224" height="62" rx="9" fill="#131B26" stroke="#253549" stroke-width="1" />
+    <text x="854" y="264" class="sans" fill="#E6EEF4" font-size="10.8" font-weight="700">Tier 3: Search &amp; Web Fallback</text>
+    <text x="854" y="280" class="mono" fill="#25D1DA" font-size="8.6">music.amazon.com/search/&lt;query&gt;</text>
+    <text x="854" y="296" class="sans" fill="#9FB2C3" font-size="9.3">Opens in Amazon Music or browser</text>
+  </g>
+</svg>

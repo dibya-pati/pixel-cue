@@ -1,0 +1,40 @@
+# Gradle & Build outputs
+.gradle/
+build/
+**/build/
+out/
+
+# Local SDK / NDK / Machine-specific properties
+local.properties
+
+# Packaged binaries & signing keys
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jks
+*.keystore
+*.peb
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin / Java / Crash logs
+.kotlin/
+hs_err_pid*
+replay_pid*
+
+# OS metadata
+.DS_Store
+**/.DS_Store
+Thumbs.db
+*~
+*.swp
